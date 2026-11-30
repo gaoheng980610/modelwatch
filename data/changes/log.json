@@ -1,9 +1,9 @@
 {
   "meta": {
-    "entries": 66,
+    "entries": 67,
     "first": "2026-10-08",
-    "latest": "2026-11-29T1529Z",
-    "total_changes": 2315
+    "latest": "2026-11-30T1906Z",
+    "total_changes": 2360
   },
   "entries": [
     {
@@ -14696,6 +14696,284 @@
           "type": "price_cached_input",
           "from": 0.0765,
           "to": 0.07
+        }
+      ]
+    },
+    {
+      "from": "2026-11-29T1529Z",
+      "to": "2026-11-30T1906Z",
+      "detected_at": "2026-11-30T19:06:06Z",
+      "count": 45,
+      "changes": [
+        {
+          "model": "kimi-pro-latest",
+          "type": "added",
+          "from": null,
+          "to": "Kimi Pro Latest"
+        },
+        {
+          "model": "ling-3-2-air",
+          "type": "added",
+          "from": null,
+          "to": "Ling 3.2 Air"
+        },
+        {
+          "model": "step-5",
+          "type": "added",
+          "from": null,
+          "to": "Step 5"
+        },
+        {
+          "model": "ling-3-0-tiny",
+          "type": "removed",
+          "from": "Ling 3.0 Tiny",
+          "to": null
+        },
+        {
+          "model": "moondream3-1-9b-a2b",
+          "type": "removed",
+          "from": "Moondream 3.1",
+          "to": null
+        },
+        {
+          "model": "moondream3-preview",
+          "type": "removed",
+          "from": "Moondream 3 Preview",
+          "to": null
+        },
+        {
+          "model": "nemotron-3-5-content-safety",
+          "type": "removed",
+          "from": "Nemotron 3.5 Content Safety",
+          "to": null
+        },
+        {
+          "model": "nex-n2-5-mini",
+          "type": "removed",
+          "from": "Nex-N2.5-Mini",
+          "to": null
+        },
+        {
+          "model": "nex-n2-5-pro",
+          "type": "removed",
+          "from": "Nex-N2.5-Pro",
+          "to": null
+        },
+        {
+          "model": "nex-n2-6",
+          "type": "removed",
+          "from": "Nex-N2.6",
+          "to": null
+        },
+        {
+          "model": "deepseek-v4-pro",
+          "type": "price_input",
+          "from": 0.89,
+          "to": 0.73698
+        },
+        {
+          "model": "deepseek-v4-pro",
+          "type": "price_output",
+          "from": 1.5069,
+          "to": 1.5063
+        },
+        {
+          "model": "deepseek-v4-pro",
+          "type": "price_cached_input",
+          "from": 0.2,
+          "to": 0.21
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_input",
+          "from": 0.0675,
+          "to": 0.0765
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_output",
+          "from": 0.225,
+          "to": 0.255
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_cached_input",
+          "from": 0.0375,
+          "to": 0.0425
+        },
+        {
+          "model": "glm-4-7",
+          "type": "price_input",
+          "from": 0.6,
+          "to": 0.4
+        },
+        {
+          "model": "glm-4-7",
+          "type": "price_output",
+          "from": 2.2,
+          "to": 1.75
+        },
+        {
+          "model": "glm-4-7",
+          "type": "price_cached_input",
+          "from": 0.11,
+          "to": 0.08
+        },
+        {
+          "model": "glm-5-3-flash",
+          "type": "price_input",
+          "from": 0.15,
+          "to": 0.0356
+        },
+        {
+          "model": "glm-5-3-flash",
+          "type": "price_output",
+          "from": 0.5,
+          "to": 0.0815
+        },
+        {
+          "model": "glm-5-3-flash",
+          "type": "max_output",
+          "from": 943717,
+          "to": 131072
+        },
+        {
+          "model": "glm-latest",
+          "type": "price_input",
+          "from": 0.0699,
+          "to": 0.0698
+        },
+        {
+          "model": "glm-latest",
+          "type": "price_output",
+          "from": 1.4,
+          "to": 1.32
+        },
+        {
+          "model": "glm-latest",
+          "type": "price_cached_input",
+          "from": 0.0689,
+          "to": 0.0703
+        },
+        {
+          "model": "glm-latest",
+          "type": "max_output",
+          "from": 943718,
+          "to": 131072
+        },
+        {
+          "model": "hy3",
+          "type": "price_input",
+          "from": 0.132,
+          "to": 0.0825
+        },
+        {
+          "model": "hy3",
+          "type": "price_output",
+          "from": 0.528,
+          "to": 0.33
+        },
+        {
+          "model": "hy3",
+          "type": "price_cached_input",
+          "from": 0.033,
+          "to": 0.020625
+        },
+        {
+          "model": "hy4-flash",
+          "type": "price_input",
+          "from": 0.035,
+          "to": 0.07
+        },
+        {
+          "model": "hy4-flash",
+          "type": "price_output",
+          "from": 0.1405,
+          "to": 0.281
+        },
+        {
+          "model": "hy4-flash",
+          "type": "price_cached_input",
+          "from": 0.0015,
+          "to": 0.003
+        },
+        {
+          "model": "hy4-preview",
+          "type": "price_input",
+          "from": 0.834,
+          "to": 0.7506
+        },
+        {
+          "model": "hy4-preview",
+          "type": "price_output",
+          "from": 2.501,
+          "to": 2.2509
+        },
+        {
+          "model": "hy4-preview",
+          "type": "price_cached_input",
+          "from": 0.042,
+          "to": 0.0378
+        },
+        {
+          "model": "kimi-k2-7-code",
+          "type": "price_input",
+          "from": 0.6,
+          "to": 0.63
+        },
+        {
+          "model": "kimi-k2-7-code",
+          "type": "price_output",
+          "from": 3.0,
+          "to": 3.5
+        },
+        {
+          "model": "kimi-k2-7-code",
+          "type": "price_cached_input",
+          "from": 0.12,
+          "to": 0.15
+        },
+        {
+          "model": "nemotron-3-5-lightning",
+          "type": "price_input",
+          "from": 0.05,
+          "to": 0.07
+        },
+        {
+          "model": "nemotron-3-5-lightning",
+          "type": "price_cached_input",
+          "from": 0.01,
+          "to": 0.04
+        },
+        {
+          "model": "qwen3-5-9b",
+          "type": "price_input",
+          "from": 0.078,
+          "to": 0.085
+        },
+        {
+          "model": "qwen3-5-9b",
+          "type": "price_output",
+          "from": 0.114,
+          "to": 0.125
+        },
+        {
+          "model": "qwen3-5-9b",
+          "type": "price_cached_input",
+          "from": 0.07,
+          "to": 0.0765
+        },
+        {
+          "model": "step-5-preview",
+          "type": "context_window",
+          "from": 1000000,
+          "to": 262144
+        },
+        {
+          "model": "step-5-preview",
+          "type": "max_output",
+          "from": 64000,
+          "to": 32768
         }
       ]
     }
