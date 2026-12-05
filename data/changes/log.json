@@ -1,9 +1,9 @@
 {
   "meta": {
-    "entries": 70,
+    "entries": 71,
     "first": "2026-10-08",
-    "latest": "2026-12-04T1447Z",
-    "total_changes": 2554
+    "latest": "2026-12-05T1534Z",
+    "total_changes": 2602
   },
   "entries": [
     {
@@ -16168,6 +16168,308 @@
           "type": "max_output",
           "from": 64000,
           "to": 943718
+        }
+      ]
+    },
+    {
+      "from": "2026-12-04T1447Z",
+      "to": "2026-12-05T1534Z",
+      "detected_at": "2026-12-05T15:34:22Z",
+      "count": 48,
+      "changes": [
+        {
+          "model": "claude-mythos-5-1",
+          "type": "added",
+          "from": null,
+          "to": "Claude Mythos 5.1"
+        },
+        {
+          "model": "claude-mythos-5-2",
+          "type": "added",
+          "from": null,
+          "to": "Claude Mythos 5.2"
+        },
+        {
+          "model": "gpt-5-6-cyber",
+          "type": "added",
+          "from": null,
+          "to": "GPT-5.6 Cyber"
+        },
+        {
+          "model": "tinsel-alpha",
+          "type": "added",
+          "from": null,
+          "to": "Tinsel Alpha"
+        },
+        {
+          "model": "magnum-v4-72b",
+          "type": "removed",
+          "from": "Magnum v4 72B",
+          "to": null
+        },
+        {
+          "model": "remm-slerp-l2-13b",
+          "type": "removed",
+          "from": "ReMM SLERP 13B",
+          "to": null
+        },
+        {
+          "model": "weaver",
+          "type": "removed",
+          "from": "Weaver (alpha)",
+          "to": null
+        },
+        {
+          "model": "claude-mythos-5",
+          "type": "capability:modalities_in",
+          "from": null,
+          "to": [
+            "text",
+            "image",
+            "file"
+          ]
+        },
+        {
+          "model": "claude-mythos-5",
+          "type": "capability:modalities_out",
+          "from": null,
+          "to": [
+            "text"
+          ]
+        },
+        {
+          "model": "deepseek-pro-latest",
+          "type": "price_input",
+          "from": 0.2245,
+          "to": 0.1307
+        },
+        {
+          "model": "deepseek-pro-latest",
+          "type": "price_cached_input",
+          "from": 0.22,
+          "to": 0.13
+        },
+        {
+          "model": "deepseek-v3-2",
+          "type": "price_input",
+          "from": 0.259,
+          "to": 0.28
+        },
+        {
+          "model": "deepseek-v3-2",
+          "type": "price_output",
+          "from": 0.8,
+          "to": 0.42
+        },
+        {
+          "model": "deepseek-v3-2",
+          "type": "price_cached_input",
+          "from": 0.14,
+          "to": 0.028
+        },
+        {
+          "model": "deepseek-v3-2",
+          "type": "max_output",
+          "from": 147456,
+          "to": 65536
+        },
+        {
+          "model": "deepseek-v4-flash-latest",
+          "type": "price_input",
+          "from": 0.0456,
+          "to": 0.0458
+        },
+        {
+          "model": "deepseek-v4-flash-latest",
+          "type": "max_output",
+          "from": 384000,
+          "to": 943718
+        },
+        {
+          "model": "deepseek-v4-pro",
+          "type": "price_input",
+          "from": 0.84852,
+          "to": 0.89
+        },
+        {
+          "model": "deepseek-v4-pro",
+          "type": "price_output",
+          "from": 1.5217,
+          "to": 1.5069
+        },
+        {
+          "model": "deepseek-v4-pro-0813",
+          "type": "price_input",
+          "from": 0.2245,
+          "to": 0.1307
+        },
+        {
+          "model": "deepseek-v4-pro-0813",
+          "type": "price_cached_input",
+          "from": 0.22,
+          "to": 0.13
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_input",
+          "from": 0.09,
+          "to": 0.0675
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_output",
+          "from": 0.3,
+          "to": 0.225
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_cached_input",
+          "from": 0.05,
+          "to": 0.0375
+        },
+        {
+          "model": "gpt-oss-120b",
+          "type": "price_input",
+          "from": 0.03,
+          "to": 0.09
+        },
+        {
+          "model": "gpt-oss-120b",
+          "type": "price_output",
+          "from": 0.187,
+          "to": 0.36
+        },
+        {
+          "model": "gpt-oss-120b",
+          "type": "price_cached_input",
+          "from": 0.03,
+          "to": null
+        },
+        {
+          "model": "hy4",
+          "type": "price_input",
+          "from": 0.417,
+          "to": 0.834
+        },
+        {
+          "model": "hy4",
+          "type": "price_output",
+          "from": 1.2505,
+          "to": 2.501
+        },
+        {
+          "model": "hy4",
+          "type": "price_cached_input",
+          "from": 0.021,
+          "to": 0.042
+        },
+        {
+          "model": "hy4",
+          "type": "max_output",
+          "from": 65536,
+          "to": 943718
+        },
+        {
+          "model": "kimi-k2-6",
+          "type": "price_input",
+          "from": 0.65,
+          "to": 0.95
+        },
+        {
+          "model": "kimi-k2-6",
+          "type": "price_output",
+          "from": 3.41,
+          "to": 4.0
+        },
+        {
+          "model": "kimi-k2-6",
+          "type": "price_cached_input",
+          "from": 0.15,
+          "to": 0.16
+        },
+        {
+          "model": "kimi-k3",
+          "type": "price_output",
+          "from": 16.0,
+          "to": 15.9
+        },
+        {
+          "model": "minimax-m3-1-flash",
+          "type": "price_input",
+          "from": 0.15,
+          "to": 0.075
+        },
+        {
+          "model": "minimax-m3-1-flash",
+          "type": "price_output",
+          "from": 0.6,
+          "to": 0.3
+        },
+        {
+          "model": "minimax-m3-1-flash",
+          "type": "price_cached_input",
+          "from": 0.015,
+          "to": 0.0075
+        },
+        {
+          "model": "mythomax-l2-13b",
+          "type": "price_input",
+          "from": 0.3,
+          "to": 0.08
+        },
+        {
+          "model": "mythomax-l2-13b",
+          "type": "price_output",
+          "from": 0.5,
+          "to": 0.11
+        },
+        {
+          "model": "mythomax-l2-13b",
+          "type": "price_cached_input",
+          "from": 0.2,
+          "to": null
+        },
+        {
+          "model": "mythomax-l2-13b",
+          "type": "context_window",
+          "from": 8192,
+          "to": 4096
+        },
+        {
+          "model": "mythomax-l2-13b",
+          "type": "max_output",
+          "from": 7372,
+          "to": 3686
+        },
+        {
+          "model": "nova-2-lite-v1",
+          "type": "price_input",
+          "from": 0.3,
+          "to": 0.33
+        },
+        {
+          "model": "nova-2-lite-v1",
+          "type": "price_output",
+          "from": 2.5,
+          "to": 2.75
+        },
+        {
+          "model": "qwen3-6-35b-a3b",
+          "type": "price_input",
+          "from": 0.12,
+          "to": 0.102
+        },
+        {
+          "model": "qwen3-6-35b-a3b",
+          "type": "price_output",
+          "from": 0.9,
+          "to": 0.765
+        },
+        {
+          "model": "qwen3-6-35b-a3b",
+          "type": "price_cached_input",
+          "from": 0.108,
+          "to": 0.092
         }
       ]
     }
