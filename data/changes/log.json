@@ -1,9 +1,9 @@
 {
   "meta": {
-    "entries": 71,
+    "entries": 72,
     "first": "2026-10-08",
-    "latest": "2026-12-05T1534Z",
-    "total_changes": 2602
+    "latest": "2026-12-06T1537Z",
+    "total_changes": 2625
   },
   "entries": [
     {
@@ -16470,6 +16470,152 @@
           "type": "price_cached_input",
           "from": 0.108,
           "to": 0.092
+        }
+      ]
+    },
+    {
+      "from": "2026-12-05T1534Z",
+      "to": "2026-12-06T1537Z",
+      "detected_at": "2026-12-06T15:37:03Z",
+      "count": 23,
+      "changes": [
+        {
+          "model": "devstral-2512",
+          "type": "removed",
+          "from": "Devstral 2 2512",
+          "to": null
+        },
+        {
+          "model": "gpt-3-5-turbo-0613",
+          "type": "removed",
+          "from": "GPT-3.5 Turbo (older v0613)",
+          "to": null
+        },
+        {
+          "model": "gpt-3-5-turbo-16k",
+          "type": "removed",
+          "from": "GPT-3.5 Turbo 16k",
+          "to": null
+        },
+        {
+          "model": "gpt-4",
+          "type": "removed",
+          "from": "GPT-4",
+          "to": null
+        },
+        {
+          "model": "mistral-large",
+          "type": "removed",
+          "from": "Mistral Large",
+          "to": null
+        },
+        {
+          "model": "mistral-large-2407",
+          "type": "removed",
+          "from": "Mistral Large 2407",
+          "to": null
+        },
+        {
+          "model": "mistral-saba",
+          "type": "removed",
+          "from": "Saba",
+          "to": null
+        },
+        {
+          "model": "mixtral-8x22b-instruct",
+          "type": "removed",
+          "from": "Mixtral 8x22B Instruct",
+          "to": null
+        },
+        {
+          "model": "deepseek-chat",
+          "type": "price_input",
+          "from": 0.2574,
+          "to": 0.32
+        },
+        {
+          "model": "deepseek-chat",
+          "type": "price_output",
+          "from": 1.0287,
+          "to": 0.89
+        },
+        {
+          "model": "deepseek-chat",
+          "type": "max_output",
+          "from": 16000,
+          "to": 16384
+        },
+        {
+          "model": "deepseek-v4-flash-0731",
+          "type": "price_input",
+          "from": 0.0458,
+          "to": 0.06
+        },
+        {
+          "model": "deepseek-v4-flash-0731",
+          "type": "price_output",
+          "from": 0.27,
+          "to": 0.18
+        },
+        {
+          "model": "deepseek-v4-flash-0731",
+          "type": "price_cached_input",
+          "from": 0.035,
+          "to": 0.015
+        },
+        {
+          "model": "deepseek-v4-flash-0731",
+          "type": "max_output",
+          "from": 943718,
+          "to": 384000
+        },
+        {
+          "model": "gpt-oss-20b",
+          "type": "price_input",
+          "from": 0.17,
+          "to": 0.03
+        },
+        {
+          "model": "gpt-oss-20b",
+          "type": "price_output",
+          "from": 0.36,
+          "to": 0.13
+        },
+        {
+          "model": "gpt-oss-20b",
+          "type": "price_cached_input",
+          "from": 0.09,
+          "to": 0.03
+        },
+        {
+          "model": "gpt-oss-20b",
+          "type": "max_output",
+          "from": 65536,
+          "to": 117964
+        },
+        {
+          "model": "kimi-k3-1-pro",
+          "type": "price_output",
+          "from": 8.8,
+          "to": 8.1
+        },
+        {
+          "model": "qwen3-6-35b-a3b",
+          "type": "price_input",
+          "from": 0.102,
+          "to": 0.12
+        },
+        {
+          "model": "qwen3-6-35b-a3b",
+          "type": "price_output",
+          "from": 0.765,
+          "to": 0.9
+        },
+        {
+          "model": "qwen3-6-35b-a3b",
+          "type": "price_cached_input",
+          "from": 0.092,
+          "to": 0.108
         }
       ]
     }
