@@ -1,9 +1,9 @@
 {
   "meta": {
-    "entries": 75,
+    "entries": 76,
     "first": "2026-10-08",
-    "latest": "2026-12-10T2235Z",
-    "total_changes": 2777
+    "latest": "2026-12-11T2323Z",
+    "total_changes": 2829
   },
   "entries": [
     {
@@ -17552,6 +17552,335 @@
           "type": "price_cached_input",
           "from": 0.108,
           "to": 0.104
+        }
+      ]
+    },
+    {
+      "from": "2026-12-10T2235Z",
+      "to": "2026-12-11T2323Z",
+      "detected_at": "2026-12-11T23:23:57Z",
+      "count": 52,
+      "changes": [
+        {
+          "model": "gpt-6-3-astra",
+          "type": "added",
+          "from": null,
+          "to": "GPT-6.3 Astra"
+        },
+        {
+          "model": "gpt-5-image",
+          "type": "removed",
+          "from": "GPT-5 Image",
+          "to": null
+        },
+        {
+          "model": "gpt-5-pro",
+          "type": "removed",
+          "from": "GPT-5 Pro",
+          "to": null
+        },
+        {
+          "model": "hy3",
+          "type": "removed",
+          "from": "Hy3",
+          "to": null
+        },
+        {
+          "model": "o3",
+          "type": "removed",
+          "from": "o3",
+          "to": null
+        },
+        {
+          "model": "o3-pro",
+          "type": "removed",
+          "from": "o3 Pro",
+          "to": null
+        },
+        {
+          "model": "deepseek-flash-latest",
+          "type": "price_input",
+          "from": 0.02,
+          "to": 0.026
+        },
+        {
+          "model": "deepseek-flash-latest",
+          "type": "price_output",
+          "from": 0.2,
+          "to": 0.26
+        },
+        {
+          "model": "deepseek-flash-latest",
+          "type": "price_cached_input",
+          "from": 0.001,
+          "to": 0.0013
+        },
+        {
+          "model": "deepseek-pro-latest",
+          "type": "price_input",
+          "from": 0.1386,
+          "to": 0.54912
+        },
+        {
+          "model": "deepseek-pro-latest",
+          "type": "price_output",
+          "from": 0.4158,
+          "to": 1.64736
+        },
+        {
+          "model": "deepseek-pro-latest",
+          "type": "price_cached_input",
+          "from": 0.00441,
+          "to": 0.017472
+        },
+        {
+          "model": "deepseek-v4-1-flash",
+          "type": "price_input",
+          "from": 0.12,
+          "to": 0.05
+        },
+        {
+          "model": "deepseek-v4-1-flash",
+          "type": "price_cached_input",
+          "from": 0.0024,
+          "to": 0.018
+        },
+        {
+          "model": "deepseek-v4-1-flash",
+          "type": "max_output",
+          "from": 393216,
+          "to": 943718
+        },
+        {
+          "model": "deepseek-v4-pro",
+          "type": "price_input",
+          "from": 0.61361,
+          "to": 0.47165
+        },
+        {
+          "model": "deepseek-v4-pro",
+          "type": "price_cached_input",
+          "from": 0.22,
+          "to": 0.23
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_input",
+          "from": 0.032878,
+          "to": 0.0675
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_output",
+          "from": 0.120553,
+          "to": 0.2025
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_cached_input",
+          "from": 0.009225,
+          "to": 0.03375
+        },
+        {
+          "model": "gpt-5-6-sol",
+          "type": "price_input",
+          "from": 5.5,
+          "to": 5.0
+        },
+        {
+          "model": "gpt-5-6-sol",
+          "type": "price_output",
+          "from": 33.0,
+          "to": 30.0
+        },
+        {
+          "model": "gpt-5-6-sol",
+          "type": "price_cached_input",
+          "from": 0.55,
+          "to": 0.5
+        },
+        {
+          "model": "gpt-5-mini",
+          "type": "price_cached_input",
+          "from": 0.025,
+          "to": 0.03
+        },
+        {
+          "model": "gpt-5-mini",
+          "type": "max_output",
+          "from": 128000,
+          "to": 360000
+        },
+        {
+          "model": "gpt-5-nano",
+          "type": "price_cached_input",
+          "from": 0.005,
+          "to": 0.01
+        },
+        {
+          "model": "gpt-5-nano",
+          "type": "max_output",
+          "from": 128000,
+          "to": 360000
+        },
+        {
+          "model": "gpt-astra-latest",
+          "type": "capability:modalities_in",
+          "from": [
+            "file",
+            "image",
+            "text"
+          ],
+          "to": [
+            "file",
+            "image",
+            "text",
+            "audio"
+          ]
+        },
+        {
+          "model": "hy4",
+          "type": "price_input",
+          "from": 0.834,
+          "to": 0.417
+        },
+        {
+          "model": "hy4",
+          "type": "price_output",
+          "from": 2.501,
+          "to": 1.2505
+        },
+        {
+          "model": "hy4",
+          "type": "price_cached_input",
+          "from": 0.042,
+          "to": 0.021
+        },
+        {
+          "model": "hy4",
+          "type": "max_output",
+          "from": 943718,
+          "to": 65536
+        },
+        {
+          "model": "inkling-2-small",
+          "type": "price_input",
+          "from": 0.15,
+          "to": 0.3
+        },
+        {
+          "model": "inkling-2-small",
+          "type": "price_output",
+          "from": 0.5,
+          "to": 1.0
+        },
+        {
+          "model": "kimi-k2-6",
+          "type": "price_input",
+          "from": 0.95,
+          "to": 0.65
+        },
+        {
+          "model": "kimi-k2-6",
+          "type": "price_output",
+          "from": 4.0,
+          "to": 3.41
+        },
+        {
+          "model": "kimi-k2-6",
+          "type": "price_cached_input",
+          "from": 0.16,
+          "to": 0.15
+        },
+        {
+          "model": "ling-3-2-flash",
+          "type": "context_window",
+          "from": 1048576,
+          "to": 262144
+        },
+        {
+          "model": "nemotron-3-5-lightning",
+          "type": "price_input",
+          "from": 0.025,
+          "to": 0.05
+        },
+        {
+          "model": "nemotron-3-5-lightning",
+          "type": "price_output",
+          "from": 0.1,
+          "to": 0.16
+        },
+        {
+          "model": "nemotron-3-5-lightning",
+          "type": "price_cached_input",
+          "from": 0.005,
+          "to": 0.01
+        },
+        {
+          "model": "nemotron-3-5-lightning",
+          "type": "max_output",
+          "from": 235929,
+          "to": 943718
+        },
+        {
+          "model": "qwen3-6-35b-a3b",
+          "type": "price_output",
+          "from": 0.867,
+          "to": 0.872
+        },
+        {
+          "model": "qwen3-6-35b-a3b",
+          "type": "price_cached_input",
+          "from": 0.104,
+          "to": 0.105
+        },
+        {
+          "model": "qwen3-8-27b",
+          "type": "price_input",
+          "from": 0.06,
+          "to": 0.04
+        },
+        {
+          "model": "qwen3-8-27b",
+          "type": "price_output",
+          "from": 1.96,
+          "to": 1.35
+        },
+        {
+          "model": "qwen3-8-27b",
+          "type": "price_cached_input",
+          "from": 0.059,
+          "to": 0.018
+        },
+        {
+          "model": "qwen3-8-27b",
+          "type": "max_output",
+          "from": 235929,
+          "to": 65536
+        },
+        {
+          "model": "qwen3-next-80b-a3b-instruct",
+          "type": "price_input",
+          "from": 0.1,
+          "to": 0.09
+        },
+        {
+          "model": "qwen3-next-80b-a3b-instruct",
+          "type": "price_cached_input",
+          "from": 0.07,
+          "to": null
+        },
+        {
+          "model": "qwen3-next-80b-a3b-instruct",
+          "type": "max_output",
+          "from": 235929,
+          "to": 16384
+        },
+        {
+          "model": "step-5",
+          "type": "max_output",
+          "from": 943718,
+          "to": 64000
         }
       ]
     }
