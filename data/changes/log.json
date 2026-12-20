@@ -1,9 +1,9 @@
 {
   "meta": {
-    "entries": 84,
+    "entries": 85,
     "first": "2026-10-08",
-    "latest": "2026-12-19T1159Z",
-    "total_changes": 3238
+    "latest": "2026-12-20T1208Z",
+    "total_changes": 3262
   },
   "entries": [
     {
@@ -20410,6 +20410,158 @@
           "type": "max_output",
           "from": 943718,
           "to": 64000
+        }
+      ]
+    },
+    {
+      "from": "2026-12-19T1159Z",
+      "to": "2026-12-20T1208Z",
+      "detected_at": "2026-12-20T12:08:49Z",
+      "count": 24,
+      "changes": [
+        {
+          "model": "deepseek-flash-latest",
+          "type": "price_input",
+          "from": 0.15,
+          "to": 0.034
+        },
+        {
+          "model": "deepseek-flash-latest",
+          "type": "price_cached_input",
+          "from": 0.003,
+          "to": 0.0165
+        },
+        {
+          "model": "deepseek-flash-latest",
+          "type": "max_output",
+          "from": 393216,
+          "to": 943718
+        },
+        {
+          "model": "deepseek-v4-1-flash-1017",
+          "type": "price_input",
+          "from": 0.1,
+          "to": 0.098
+        },
+        {
+          "model": "deepseek-v4-1-flash-1017",
+          "type": "price_output",
+          "from": 0.4,
+          "to": 0.294
+        },
+        {
+          "model": "deepseek-v4-1-flash-1017",
+          "type": "price_cached_input",
+          "from": 0.002,
+          "to": 0.00294
+        },
+        {
+          "model": "deepseek-v4-1-flash-1017",
+          "type": "max_output",
+          "from": 943718,
+          "to": 393216
+        },
+        {
+          "model": "deepseek-v4-1-flash-1214",
+          "type": "price_input",
+          "from": 0.15,
+          "to": 0.034
+        },
+        {
+          "model": "deepseek-v4-1-flash-1214",
+          "type": "price_cached_input",
+          "from": 0.003,
+          "to": 0.0165
+        },
+        {
+          "model": "deepseek-v4-1-flash-1214",
+          "type": "max_output",
+          "from": 393216,
+          "to": 943718
+        },
+        {
+          "model": "ergo-1-0",
+          "type": "price_input",
+          "from": 0.78,
+          "to": 1.0
+        },
+        {
+          "model": "ergo-1-0",
+          "type": "price_output",
+          "from": 2.34,
+          "to": 3.0
+        },
+        {
+          "model": "ergo-1-0",
+          "type": "price_cached_input",
+          "from": 0.02574,
+          "to": 0.03
+        },
+        {
+          "model": "gemma-3-27b-it",
+          "type": "price_output",
+          "from": 0.16,
+          "to": 0.45
+        },
+        {
+          "model": "gemma-3-27b-it",
+          "type": "price_cached_input",
+          "from": null,
+          "to": 0.04
+        },
+        {
+          "model": "gemma-3-27b-it",
+          "type": "max_output",
+          "from": 16384,
+          "to": 117964
+        },
+        {
+          "model": "muse-glimmer-1-5",
+          "type": "capability:tool_use",
+          "from": false,
+          "to": true
+        },
+        {
+          "model": "qwen3-5-35b-a3b",
+          "type": "price_input",
+          "from": 0.065,
+          "to": 0.15
+        },
+        {
+          "model": "qwen3-5-35b-a3b",
+          "type": "price_output",
+          "from": 0.75,
+          "to": 1.0
+        },
+        {
+          "model": "qwen3-5-35b-a3b",
+          "type": "price_cached_input",
+          "from": 0.0325,
+          "to": 0.05
+        },
+        {
+          "model": "qwen3-5-35b-a3b",
+          "type": "max_output",
+          "from": 131072,
+          "to": 235929
+        },
+        {
+          "model": "qwen3-6-35b-a3b",
+          "type": "price_input",
+          "from": 0.117,
+          "to": 0.12
+        },
+        {
+          "model": "qwen3-6-35b-a3b",
+          "type": "price_output",
+          "from": 0.878,
+          "to": 0.9
+        },
+        {
+          "model": "qwen3-6-35b-a3b",
+          "type": "price_cached_input",
+          "from": 0.105,
+          "to": 0.108
         }
       ]
     }
