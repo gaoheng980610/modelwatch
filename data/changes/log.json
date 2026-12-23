@@ -1,9 +1,9 @@
 {
   "meta": {
-    "entries": 87,
+    "entries": 88,
     "first": "2026-10-08",
-    "latest": "2026-12-22T1356Z",
-    "total_changes": 3333
+    "latest": "2026-12-23T1343Z",
+    "total_changes": 3374
   },
   "entries": [
     {
@@ -21004,6 +21004,260 @@
           "type": "max_output",
           "from": 524288,
           "to": 943718
+        }
+      ]
+    },
+    {
+      "from": "2026-12-22T1356Z",
+      "to": "2026-12-23T1343Z",
+      "detected_at": "2026-12-23T13:43:06Z",
+      "count": 41,
+      "changes": [
+        {
+          "model": "hermes-4-405b",
+          "type": "removed",
+          "from": "Hermes 4 405B",
+          "to": null
+        },
+        {
+          "model": "ling-3-0-flash",
+          "type": "removed",
+          "from": "Ling 3.0 Flash",
+          "to": null
+        },
+        {
+          "model": "nemotron-3-nano-30b-a3b",
+          "type": "removed",
+          "from": "Nemotron 3 Nano 30B A3B",
+          "to": null
+        },
+        {
+          "model": "deepseek-flash-latest",
+          "type": "price_input",
+          "from": 0.034,
+          "to": 0.15
+        },
+        {
+          "model": "deepseek-flash-latest",
+          "type": "price_output",
+          "from": 0.46,
+          "to": 0.6
+        },
+        {
+          "model": "deepseek-flash-latest",
+          "type": "price_cached_input",
+          "from": 0.009,
+          "to": 0.003
+        },
+        {
+          "model": "deepseek-flash-latest",
+          "type": "max_output",
+          "from": 943718,
+          "to": 393216
+        },
+        {
+          "model": "deepseek-v4-1-flash-1214",
+          "type": "price_input",
+          "from": 0.034,
+          "to": 0.15
+        },
+        {
+          "model": "deepseek-v4-1-flash-1214",
+          "type": "price_output",
+          "from": 0.46,
+          "to": 0.6
+        },
+        {
+          "model": "deepseek-v4-1-flash-1214",
+          "type": "price_cached_input",
+          "from": 0.009,
+          "to": 0.003
+        },
+        {
+          "model": "deepseek-v4-1-flash-1214",
+          "type": "max_output",
+          "from": 943718,
+          "to": 393216
+        },
+        {
+          "model": "gemma-3-4b-it",
+          "type": "price_input",
+          "from": 0.04,
+          "to": 0.05
+        },
+        {
+          "model": "gemma-3-4b-it",
+          "type": "price_output",
+          "from": 0.05,
+          "to": 0.1
+        },
+        {
+          "model": "gemma-3-4b-it",
+          "type": "price_cached_input",
+          "from": 0.02,
+          "to": null
+        },
+        {
+          "model": "gemma-3-4b-it",
+          "type": "max_output",
+          "from": 117964,
+          "to": 16384
+        },
+        {
+          "model": "glm-5-3-flash",
+          "type": "price_input",
+          "from": 0.11,
+          "to": 0.075
+        },
+        {
+          "model": "glm-5-3-flash",
+          "type": "price_output",
+          "from": 0.6,
+          "to": 0.25
+        },
+        {
+          "model": "glm-5-3-flash",
+          "type": "price_cached_input",
+          "from": 0.02,
+          "to": 0.015
+        },
+        {
+          "model": "glm-flash-latest",
+          "type": "price_input",
+          "from": 0.11,
+          "to": 0.075
+        },
+        {
+          "model": "glm-flash-latest",
+          "type": "price_output",
+          "from": 0.6,
+          "to": 0.25
+        },
+        {
+          "model": "glm-flash-latest",
+          "type": "price_cached_input",
+          "from": 0.02,
+          "to": 0.015
+        },
+        {
+          "model": "gpt-5-6-sol",
+          "type": "price_input",
+          "from": 5.0,
+          "to": 5.5
+        },
+        {
+          "model": "gpt-5-6-sol",
+          "type": "price_output",
+          "from": 30.0,
+          "to": 33.0
+        },
+        {
+          "model": "gpt-5-6-sol",
+          "type": "price_cached_input",
+          "from": 0.5,
+          "to": 0.55
+        },
+        {
+          "model": "inkling-2-mini",
+          "type": "price_input",
+          "from": 0.02475,
+          "to": 0.06
+        },
+        {
+          "model": "inkling-2-mini",
+          "type": "price_output",
+          "from": 0.099,
+          "to": 0.24
+        },
+        {
+          "model": "inkling-2-mini",
+          "type": "price_cached_input",
+          "from": 0.01176,
+          "to": 0.012
+        },
+        {
+          "model": "kimi-k3-1-pro",
+          "type": "price_input",
+          "from": 0.2298,
+          "to": 0.3
+        },
+        {
+          "model": "kimi-k3-1-pro",
+          "type": "price_output",
+          "from": 8.991,
+          "to": 8.0
+        },
+        {
+          "model": "kimi-k3-1-pro",
+          "type": "price_cached_input",
+          "from": 0.17205,
+          "to": 0.15
+        },
+        {
+          "model": "kimi-pro-latest",
+          "type": "price_input",
+          "from": 0.2298,
+          "to": 0.3
+        },
+        {
+          "model": "kimi-pro-latest",
+          "type": "price_output",
+          "from": 8.991,
+          "to": 8.0
+        },
+        {
+          "model": "kimi-pro-latest",
+          "type": "price_cached_input",
+          "from": 0.17205,
+          "to": 0.15
+        },
+        {
+          "model": "muse-ember",
+          "type": "max_output",
+          "from": 524288,
+          "to": 943718
+        },
+        {
+          "model": "qwen3-5-35b-a3b",
+          "type": "price_input",
+          "from": 0.065,
+          "to": 0.15
+        },
+        {
+          "model": "qwen3-5-35b-a3b",
+          "type": "price_output",
+          "from": 0.75,
+          "to": 1.0
+        },
+        {
+          "model": "qwen3-5-35b-a3b",
+          "type": "price_cached_input",
+          "from": 0.0325,
+          "to": 0.05
+        },
+        {
+          "model": "qwen3-5-35b-a3b",
+          "type": "max_output",
+          "from": 131072,
+          "to": 235929
+        },
+        {
+          "model": "qwen3-next-80b-a3b-instruct",
+          "type": "price_input",
+          "from": 0.1,
+          "to": 0.09
+        },
+        {
+          "model": "qwen3-next-80b-a3b-instruct",
+          "type": "price_cached_input",
+          "from": 0.07,
+          "to": null
+        },
+        {
+          "model": "qwen3-next-80b-a3b-instruct",
+          "type": "max_output",
+          "from": 235929,
+          "to": 16384
         }
       ]
     }
