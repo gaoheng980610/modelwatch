@@ -1,9 +1,9 @@
 {
   "meta": {
-    "entries": 97,
+    "entries": 98,
     "first": "2026-10-08",
-    "latest": "2027-01-01T1454Z",
-    "total_changes": 3611
+    "latest": "2027-01-02T1337Z",
+    "total_changes": 3638
   },
   "entries": [
     {
@@ -22752,6 +22752,176 @@
           "type": "max_output",
           "from": 32768,
           "to": 81920
+        }
+      ]
+    },
+    {
+      "from": "2027-01-01T1454Z",
+      "to": "2027-01-02T1337Z",
+      "detected_at": "2027-01-02T13:37:56Z",
+      "count": 27,
+      "changes": [
+        {
+          "model": "river-1-base",
+          "type": "added",
+          "from": null,
+          "to": "River-1 Base"
+        },
+        {
+          "model": "solar-mini4",
+          "type": "added",
+          "from": null,
+          "to": "Solar Mini 4"
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_input",
+          "from": 0.0455,
+          "to": 0.032878
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_output",
+          "from": 0.221,
+          "to": 0.120553
+        },
+        {
+          "model": "gemma-4-26b-a4b-it",
+          "type": "price_cached_input",
+          "from": 0.02275,
+          "to": 0.009225
+        },
+        {
+          "model": "gemma-4-31b-it",
+          "type": "price_input",
+          "from": 0.079,
+          "to": 0.083
+        },
+        {
+          "model": "gemma-4-31b-it",
+          "type": "price_output",
+          "from": 0.132,
+          "to": 0.14
+        },
+        {
+          "model": "gemma-4-31b-it",
+          "type": "price_cached_input",
+          "from": 0.039,
+          "to": 0.042
+        },
+        {
+          "model": "glm-5-1",
+          "type": "price_input",
+          "from": 1.95,
+          "to": 1.19
+        },
+        {
+          "model": "glm-5-1",
+          "type": "price_output",
+          "from": 6.2,
+          "to": 3.74
+        },
+        {
+          "model": "glm-5-1",
+          "type": "price_cached_input",
+          "from": 0.312,
+          "to": 0.6
+        },
+        {
+          "model": "glm-5-1",
+          "type": "max_output",
+          "from": 65535,
+          "to": 131072
+        },
+        {
+          "model": "llama-3-1-8b-instruct",
+          "type": "price_input",
+          "from": 0.02,
+          "to": 0.05
+        },
+        {
+          "model": "llama-3-1-8b-instruct",
+          "type": "price_output",
+          "from": 0.04,
+          "to": 0.08
+        },
+        {
+          "model": "llama-3-1-8b-instruct",
+          "type": "price_cached_input",
+          "from": null,
+          "to": 0.025
+        },
+        {
+          "model": "llama-3-1-8b-instruct",
+          "type": "max_output",
+          "from": 16384,
+          "to": 117964
+        },
+        {
+          "model": "mistral-5-flash",
+          "type": "price_input",
+          "from": 0.084,
+          "to": 0.168
+        },
+        {
+          "model": "mistral-5-flash",
+          "type": "price_output",
+          "from": 0.24,
+          "to": 0.48
+        },
+        {
+          "model": "mistral-5-flash",
+          "type": "price_cached_input",
+          "from": 0.01,
+          "to": 0.02
+        },
+        {
+          "model": "mistral-5-nano",
+          "type": "price_input",
+          "from": 0.042,
+          "to": 0.084
+        },
+        {
+          "model": "mistral-5-nano",
+          "type": "price_output",
+          "from": 0.12,
+          "to": 0.24
+        },
+        {
+          "model": "mistral-5-nano",
+          "type": "price_cached_input",
+          "from": 0.005,
+          "to": 0.01
+        },
+        {
+          "model": "mistral-large-2512",
+          "type": "price_cached_input",
+          "from": null,
+          "to": 0.05
+        },
+        {
+          "model": "mistral-medium-3-5",
+          "type": "price_cached_input",
+          "from": null,
+          "to": 0.15
+        },
+        {
+          "model": "muse-ember-1-1",
+          "type": "max_output",
+          "from": 943718,
+          "to": 524288
+        },
+        {
+          "model": "qwen3-coder-30b-a3b-instruct",
+          "type": "price_input",
+          "from": 0.07,
+          "to": 0.15
+        },
+        {
+          "model": "qwen3-coder-30b-a3b-instruct",
+          "type": "price_output",
+          "from": 0.28,
+          "to": 0.6
         }
       ]
     }
